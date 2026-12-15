@@ -1,7 +1,7 @@
 import React from 'react'
 import Image from 'next/image'
 import Link from 'next/link'
-import { FaFacebookF, FaGithub, FaLinkedin } from 'react-icons/fa'
+import { FaTwitter, FaGithub, FaLinkedin } from 'react-icons/fa'
 
 const Hero = () => {
   return (
@@ -20,8 +20,8 @@ const Hero = () => {
             <Link href="https://www.linkedin.com/in/kevin-olenga-kalenga-127452244/" className='text-2xl text-gray-600 hover:text-primary dark:text-gray-300 transition-colors'>
                <FaLinkedin />
             </Link>
-            <Link href="https://www.facebook.com/king.kevinkonvict" className='text-2xl text-gray-600 hover:text-primary dark:text-gray-300 transition-colors'>
-               <FaFacebookF />
+            <Link href="https://www.twitter.com/" className='text-2xl text-gray-600 hover:text-primary dark:text-gray-300 transition-colors'>
+               <FaTwitter />
             </Link>
           </div>
           <div className='flex flex-col md:flex-row justify-center gap-4'>
